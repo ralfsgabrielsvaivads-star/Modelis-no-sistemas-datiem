@@ -1,0 +1,6 @@
+Datu kopa: system_working_performance_dataset.csv (datora/servera veiktspējas mērījumi)
+Lejupielādes saite (fails): https://raw.githubusercontent.com/sahebkumar-ai/Predicting-Enterprise-Server-Failure/main/system_working_performance_dataset.csv
+Repozitorijs: https://github.com/sahebkumar-ai/Predicting-Enterprise-Server-Failure
+Lejupielādes datums: 2026-12-13
+Licence: repozitorijā licences fails nav atrasts (licence nav norādīta).
+Piezīme: fails ir ielikts tieši tāds, kāds lejupielādēts, bez jebkādām izmaiņām.
